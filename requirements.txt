@@ -9,4 +9,4 @@ librosa==0.7.2
 PyAudio==0.2.11
 plotly==4.10.0
 pyserial==3.4
-scikit_learn==0.23.2
+scikit_learn==1.5.0
